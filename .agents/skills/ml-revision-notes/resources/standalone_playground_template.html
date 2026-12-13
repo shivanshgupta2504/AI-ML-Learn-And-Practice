@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive ML Concept Playground</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --fg: #0f172a;
+      --muted: #475569;
+      --accent: #2563eb;
+      --accent-2: #dc2626;
+      --accent-3: #16a34a;
+      --grid: #cbd5e1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --border: #1e293b;
+        --fg: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --accent-2: #f87171;
+        --accent-3: #4ade80;
+        --grid: #334155;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    h1 { font-size: 1.15rem; margin: 0 0 4px 0; }
+    p.subtitle { font-size: 0.875rem; color: var(--muted); margin: 0 0 16px 0; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 16px;
+      font-size: 0.85rem;
+    }
+    .control-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    input[type="range"] { accent-color: var(--accent); cursor: pointer; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    canvas, svg {
+      width: 100%;
+      max-width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      display: block;
+    }
+    .readout {
+      margin-top: 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1><!-- Concept Title --></h1>
+    <p class="subtitle"><!-- 1-line geometric / mathematical intuition --></p>
+    <div class="controls">
+      <!-- Sliders / Toggles here -->
+    </div>
+    <canvas id="stage" width="840" height="420"></canvas>
+    <div id="readout" class="readout mono"></div>
+  </div>
+  <script>
+    // Pure zero-dependency vanilla JS interactive rendering
+    // Read computed CSS variables via getComputedStyle(document.documentElement) so dark/light themes render cleanly
+  </script>
+</body>
+</html>

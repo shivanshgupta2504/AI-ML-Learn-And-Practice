@@ -1,0 +1,70 @@
+# ── Python & uv ──────────────────────────────────────────────
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# ── Test, Lint & Type Caches ─────────────────────────────────
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# ── Jupyter Notebooks ────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ── Secrets & Local Agent Configs (NEVER commit!) ────────────
+.env
+.env.*
+!.env.example
+kaggle.json
+*api*key*.txt
+*.pem
+*.key
+.agents/mcp_config.json
+.tavily/
+
+# ── Datasets & Large Data Files (downloaded via Kaggle/scripts) ─
+**/datasets/*
+!**/datasets/.gitkeep
+!**/datasets/README.md
+*.zip
+*.tar.gz
+*.parquet
+*.feather
+*.duckdb
+*.sqlite
+*.db
+
+# ── Trained Models & Experiment Tracking Artifacts ───────────
+*.pkl
+*.joblib
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.h5
+mlruns/
+mlartifacts/
+wandb/
+
+# ──Scratch / Temp Work ───────────────────────────────────────
+scratch/
+_temp*/
+tmp/
+
+# ── IDE & OS Noise ───────────────────────────────────────────
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+Thumbs.db
+Desktop.ini
+.DS_Store
